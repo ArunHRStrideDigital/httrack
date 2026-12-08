@@ -408,7 +408,6 @@ note:	the hts-log.txt file, and hts-cache folder, may contain sensitive informat
 10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/3115-C4-2013-SM Proceedings.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=6)
 
 
-
 HTTrack Website Copier/3.49-2 mirror complete in 9 minutes 41 seconds : 1029 links scanned, 831 files written (320842914 bytes overall) [307939639 bytes received at 530016 bytes/sec], 24322504 bytes transferred using HTTP compression in 259 files, ratio 29%, 24.0 requests per connection
 
 (197 errors, 0 warnings, 0 messages)
