@@ -1,208 +1,415 @@
-HTTrack3.49-2+htsswf+htsjava launched on Wed, 01 Jul 2026 10:18:46 at https://suchitwamission.org/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
-(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://suchitwamission.org/ -O1 "C:\My Web Sites\Suchithwa Mission" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
-
-Information, Warnings and Errors reported for this mirror:
-note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
-	such as username/password authentication for websites mirrored in this project
-	do not share these files/folders if you want these information to remain private
-
-10:20:45	Error: 	"Bad Request" (400) at link https://www.googletagmanager.com/gtm.js?id= (from https://suchitwamission.org/)
-10:26:51	Error: 	"Not Found" (404) at link https://suchitwamission.org/orders-notification/public/img/icons/mouse-pointer.svg (from https://suchitwamission.org/orders-notification/govt_orders)
-10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/press-release?page=2 (from https://suchitwamission.org/press-release)
-10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/subscribe (from https://suchitwamission.org/press-release)
-10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/set_latest_news (from https://suchitwamission.org/press-release)
-10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/switch/language/en (from https://suchitwamission.org/orders-notification/tender_quotations)
-10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/orders-notification/window.location.href (from https://suchitwamission.org/orders-notification/tender_quotations)
-10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/empanelment/EOTlnkHoVa7OKRCB3GIV.pdf (from https://suchitwamission.org/empanelment)
-10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/empanelmentlist/TyqvJwXV6jS0J8gB311m.pdf (from https://suchitwamission.org/empanelment-list)
-10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/empanelmentlist/BtZmhORDcCPPjjT3iPcW.pdf (from https://suchitwamission.org/empanelment-list)
-10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/empanelmentlist/MH7aikaCuPRBk1KBEQl5.pdf (from https://suchitwamission.org/empanelment-list)
-10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/empanelmentlist/3OuXQs4s3d8v3k2uS25Z.pdf (from https://suchitwamission.org/empanelment-list)
-10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/empanelmentlist/2m4bqnszhq1zyfQW7T1Q.pdf (from https://suchitwamission.org/empanelment-list)
-10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/empanelmentlist/tBSSP5Z3ni7g3S0GAlWP.pdf (from https://suchitwamission.org/empanelment-list)
-10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/empanelmentlist/KFmkJ1Q3kQKokmhYkFPa.pdf (from https://suchitwamission.org/empanelment-list)
-10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/empanelmentlist/Wg80D3m6Y9ETQt863a0Q.pdf (from https://suchitwamission.org/empanelment-list)
-10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/empanelmentlist/vqdqaJV7YmVZxRdFNqnZ.pdf (from https://suchitwamission.org/empanelment-list)
-10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/empanelmentlist/g8rYGzUSNcqyZZbxU2DO.pdf (from https://suchitwamission.org/empanelment-list)
-10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/empanelmentlist/pk5MGn5HKf76IAdDQJed.pdf (from https://suchitwamission.org/empanelment-list)
-10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/empanelmentlist/I1qDe8PP7KBcQY6VCNhR.pdf (from https://suchitwamission.org/empanelment-list)
-10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/empanelmentlist/JYfE79CzWTNTM2s5HXMI.pdf (from https://suchitwamission.org/empanelment-list)
-10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/empanelmentlist/UhqwAC5g7HskoY4u0q5Y.pdf (from https://suchitwamission.org/empanelment-list)
-10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/empanelmentlist/2kKc0qpmpmd8oEwSbYRW.pdf (from https://suchitwamission.org/empanelment-list)
-10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/empanelmentlist/4ROEk55pXwL7gt5ooLMA.pdf (from https://suchitwamission.org/empanelment-list)
-10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/empanelmentlist/Frcc0OYv70CEDCCphpoH.pdf (from https://suchitwamission.org/empanelment-list)
-10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/empanelmentlist/1umvcP2KzVcEKXlz92CU.pdf (from https://suchitwamission.org/empanelment-list)
-10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/empanelmentlist/cd0vkshMh5xV1yHPQx0K.pdf (from https://suchitwamission.org/empanelment-list)
-10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/empanelmentlist/LyFk2GvsnpsktnyjxIcZ.pdf (from https://suchitwamission.org/empanelment-list)
-10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/empanelmentlist/AEl6VOBUjLrgxcpzq5lf.pdf (from https://suchitwamission.org/empanelment-list)
-10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/switch/language/mal (from https://suchitwamission.org/latest-updates)
-10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/headline/VjrIWyMDbaU3KRlIufe7.pdf (from https://suchitwamission.org/latest-updates)
-10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/headline/sGY0v2Yd7t4ufusy8S6g.pdf (from https://suchitwamission.org/latest-updates)
-10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/headline/1780742167_6a23f81753f38.pdf (from https://suchitwamission.org/latest-updates)
-10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/headline/1780742220_6a23f84c5dc75.pdf (from https://suchitwamission.org/latest-updates)
-10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/headline/1780590988_6a21a98cac7ca.pdf (from https://suchitwamission.org/latest-updates)
-10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/headline/1780590813_6a21a8dd5186f.pdf (from https://suchitwamission.org/latest-updates)
-10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/headline/1780389997_6a1e986db6e2a.pdf (from https://suchitwamission.org/latest-updates)
-10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/headline/1780292724_6a1d1c7474ae5.pdf (from https://suchitwamission.org/latest-updates)
-10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/headline/dDKteMhB3rQ3Zsjqwt1v.pdf (from https://suchitwamission.org/latest-updates)
-10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/digital-library/lwm (from https://suchitwamission.org/lwm)
-10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/lwm/technical-details_19 (from https://suchitwamission.org/lwm)
-10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/lwm/technical-details_18 (from https://suchitwamission.org/lwm)
-10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/lwm/technical-details_11 (from https://suchitwamission.org/lwm)
-10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/lwm/mobile-septage-treatment-unit (from https://suchitwamission.org/lwm)
-10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/lwm/greywater-management-facility (from https://suchitwamission.org/lwm)
-10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/lwm/faecal-sludge-treatment-plant (from https://suchitwamission.org/lwm)
-10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/lwm/sewage-treatment-plant (from https://suchitwamission.org/lwm)
-10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/GeMLoHQYjZx3qcmF0JxY.pdf (from https://suchitwamission.org/lwm)
-10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/FaH7aYHBiConPcBvuMfi.pdf (from https://suchitwamission.org/lwm)
-10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/m34FAulP42KKA6badvtM.pdf (from https://suchitwamission.org/lwm)
-10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/LefdokuGPogwIQu3SXNX.pdf (from https://suchitwamission.org/lwm)
-10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/GRdi6QfkLGSf6dqFbgtP.pdf (from https://suchitwamission.org/lwm)
-10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/orders-notification/lwm/govt_orders (from https://suchitwamission.org/lwm)
-10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/orders-notification/lwm/tender_quotations (from https://suchitwamission.org/lwm)
-10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/orders-notification/lwm/notifications (from https://suchitwamission.org/lwm)
-10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/orders-notification/lwm/circulars (from https://suchitwamission.org/lwm)
-10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/orders-notification/lwm/proceedings (from https://suchitwamission.org/lwm)
-10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/news-and-events/anti-dumping-campaign-nss-volunteers-with-camera-eyes (from https://suchitwamission.org/lwm)
-10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/news-and-events/orientation-26-refresher-training-on-swachh-bharat-mission-urban-scheme-and-swachh-survekshan (from https://suchitwamission.org/lwm)
-10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/news-and-events/attukal-pongala-green-protocol-campaign-inauguration (from https://suchitwamission.org/lwm)
-10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/news-and-events/orientation-workshop-for-namaste-nodal-officers (from https://suchitwamission.org/lwm)
-10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/digital-library/swm (from https://suchitwamission.org/swm)
-10:27:06	Error: 	"Not Found" (404) at link https://suchitwamission.org/publication/public/img/icons/mouse-pointer.svg (from https://suchitwamission.org/publication/swm-rules-2026)
-10:28:08	Error: 	"Not Found" (404) at link https://suchitwamission.org/news-and-events/public/img/icons/mouse-pointer.svg (from https://suchitwamission.org/news-and-events/e0b4b8e0b58de0b4b8e0b58d-e0b495)
-10:28:08	Error: 	"Not Found" (404) at link https://suchitwamission.org/testimonials/public/img/icons/mouse-pointer.svg (from https://suchitwamission.org/testimonials/abraham-thomas-renjith)
-10:28:08	Error: 	"Not Found" (404) at link https://suchitwamission.org/publication/iec/public/img/icons/mouse-pointer.svg (from https://suchitwamission.org/publication/iec/booklets)
-10:28:09	Error: 	"Not Found" (404) at link https://suchitwamission.org/programmes/public/img/icons/mouse-pointer.svg (from https://suchitwamission.org/programmes/suchitwa-keralam-28rural29)
-10:28:09	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/G.O.1455 (1).pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=3)
-10:28:09	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/G.O. 1456.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=3)
-10:28:09	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/G O(Rt) 1755-2024-LSGD.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=3)
-10:28:09	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/GO 1401-2023 Plan Rev.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=3)
-10:28:09	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/G.O.(Rt)No.2515-2024-LSGD Dated1-12-2024.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=3)
-10:28:09	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/GO 1835(1).pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=3)
-10:28:09	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/GO(rt)no 2555-2024-LSGD janakiya campaign commitee-new members.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=3)
-10:28:09	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Forward Linkage of Non-biodegradable Waste Empanelment List.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=3)
-10:28:09	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/GO(rt) no 1427-2024lsgd wayanad waste mgmt.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=3)
-10:28:09	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/SGLR GO.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=3)
-10:28:09	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/User Fee GO.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=4)
-10:28:09	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Empanelled Agencies for GC - 5 Agencies - 4-01-2022.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=5)
-10:28:09	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/HKS GO.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=5)
-10:28:09	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/GO  AS of R&U 22-23.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=5)
-10:28:09	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/G.O.NO.3180  GO  ODF Plus.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=5)
-10:28:09	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/gobioremd.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=5)
-10:28:09	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/GC - Hi-Tech - 08-11-2021.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=5)
-10:28:09	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/2537-C1-2021-SM - Empanellment proceedings (1).pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=5)
-10:28:09	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/engineer consultan.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=5)
-10:28:09	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/All Unit Rate - 16-09-2022.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=5)
-10:28:09	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Request for Proposal (RFP) - Empanelment Proceedings 27-05-2022.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=5)
-10:28:09	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/HSS Extension-2022.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=5)
-10:28:09	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Enforcement Squad GO.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=5)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/go212.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=10)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/go211.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=10)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/go210.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=10)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/go209.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=10)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/go208.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=10)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/go207.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=10)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/go206.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=10)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/go205.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=10)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/go204.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=10)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/go203.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=10)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/go202.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=10)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/go201.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=10)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/go200.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=10)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/orders-notification/govt_orders?page=13 (from https://suchitwamission.org/orders-notification/govt_orders?page=10)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/HbBkziHIc9E3j16rQ1of.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/mZ4Mn79AzTa6V5OeAiuC.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/f0jDZIclP2YZMvPBEKhn.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/T71cXH1XIRGw6Nw39kya.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/NwSTUy26NhRGmgUspEec.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/lxhKv6WORXrMCGM288HG.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/7pWnGzqyCbiJbJyBdFpm.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/XlJ2ROMZXHq6F0Cr8TcO.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/udS0MNOoZHjpmI233aL3.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/PzZ0lSFl8e8B3Xgf0SnD.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/rCyGeYDV63fZZLhnn9AO.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/ndV0UfVHi7EJNKdyQLt1.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/kZJ12bvafJuamX9BqhbP.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/T11HhZvfGwFuk82H9aQa.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/m2Ci8bbFl7Lb445kQVSi.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/JgluvWY1HHB65si7nL8V.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/FmsykW4r98LyxblbRO3o.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/ssbcIVxb3dMEZweL0jSe.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/ihNhqDfqmvsx0TOwisxR.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/orders-notification/govt_orders?page=20 (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/orders-notification/govt_orders?page=14 (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/orders-notification/govt_orders?page=15 (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/orders-notification/govt_orders?page=16 (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/orders-notification/govt_orders?page=17 (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/orders-notification/govt_orders?page=18 (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/orders-notification/govt_orders?page=19 (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/8DUGT7UoEVag3Iw8hIwg.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=22)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/rssiHJiCyzmmZwuQzTrO.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=22)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/kCqqzI5PWWio4NPw5BDG.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=22)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/S6ucTW8jVnSpkvAi1Oug.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=22)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/clJOzINUw9DBeoSVoS8H.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=22)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/ISu34QBNj4p4NnIaPIEq.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=22)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/gSRASyV2F25MFnoBkZ9j.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=22)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/ABt1FxBk8go7cnTqMQH8.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=22)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/CdwJ1Ua8AaTKv7c8x4Vz.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=22)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/qEpluiSNKpZlm70qxhXH.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=22)
-10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/DSNR4IQrEuYXEim3sr29.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=22)
-10:28:19	Error: 	"Not Found" (404) at link https://suchitwamission.org/swm/public/img/icons/mouse-pointer.svg (from https://suchitwamission.org/swm/waste-to-energy-plants)
-10:28:19	Error: 	"Not Found" (404) at link https://suchitwamission.org/swm/image37.jpg (from https://suchitwamission.org/swm/centralized-biogas)
-10:28:19	Error: 	"Not Found" (404) at link https://suchitwamission.org/swm/image19.png (from https://suchitwamission.org/swm/centralized-biogas)
-10:28:19	Error: 	"Not Found" (404) at link https://suchitwamission.org/orders-notification/swm/public/img/icons/mouse-pointer.svg (from https://suchitwamission.org/orders-notification/swm/govt_orders)
-10:28:20	Error: 	"Not Found" (404) at link https://suchitwamission.org/video-gallery/public/img/icons/mouse-pointer.svg (from https://suchitwamission.org/video-gallery/iec)
-10:28:20	Error: 	"Not Found" (404) at link https://suchitwamission.org/news-media/iec/public/img/icons/mouse-pointer.svg (from https://suchitwamission.org/news-media/iec/paper-cuttings)
-10:28:20	Error: 	"Not Found" (404) at link https://suchitwamission.org/capacity-building/public/img/icons/mouse-pointer.svg (from https://suchitwamission.org/capacity-building/resources-and-tools)
-10:28:20	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/SM-390-2025-Grey water proceedings (1).pdf (from https://suchitwamission.org/orders-notification/proceedings?page=2)
-10:28:20	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Packaged Proceedings-1.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=2)
-10:28:20	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/LWM Empanelment 2025-2028-1 (1).pdf (from https://suchitwamission.org/orders-notification/proceedings?page=2)
-10:28:20	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/List of empaneled agencies for forward linkage of non-biodegradable waste having direct agreement with cement factories.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=2)
-10:28:20	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Power Green Eco Solutions - SM_843_2024-C4.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=2)
-10:28:20	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Patcast Industries - SM_842_2024-C4 .pdf (from https://suchitwamission.org/orders-notification/proceedings?page=2)
-10:28:20	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Green Earth Solutions.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=2)
-10:28:20	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Ecobean Enviro Solutions.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=2)
-10:28:20	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Proceedings AGSO (1).pdf (from https://suchitwamission.org/orders-notification/proceedings?page=2)
-10:28:20	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Proceedings agripoint (1).pdf (from https://suchitwamission.org/orders-notification/proceedings?page=2)
-10:28:20	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Omega Proceedings (2).pdf (from https://suchitwamission.org/orders-notification/proceedings?page=2)
-10:28:20	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/document (2) (1).pdf (from https://suchitwamission.org/orders-notification/proceedings?page=2)
-10:28:20	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Hygiene - Ring - 14-11-2024.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=2)
-10:28:20	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/GC - MHT.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=2)
-10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/VYBECOS Proceedings.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=2)
-10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Omega Proceedings (1).pdf (from https://suchitwamission.org/orders-notification/proceedings?page=2)
-10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Thalir Haritha Karma Sena - Ring Compost.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=2)
-10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Parakkal Proceedings.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=2)
-10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Liger - Ring Compost - 14-11-2024.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=3)
-10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Keeral - GC - 15-11-24.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=3)
-10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/E-nadu - Gee Community, Eyc- 29-11-2024.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=3)
-10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/4561-C4-2024-SM-Best Industries.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=3)
-10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/4423-C4-2024-SM - Niravu.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=3)
-10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/5121-C4-2024-SM - Raju%27s.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=3)
-10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/4547-C4-2024-SM- MRM.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=3)
-10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/4566-C4-2024-SM - Jetco.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=3)
-10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Foab - Innoculum - 24-2024.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=3)
-10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/COINCO - Ring Compost - 19-10-2024.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=3)
-10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Arangathu Aggregates - C&D Waste - 19-10-2024.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=3)
-10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/2781-C4-2024-SM Sunage.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=3)
-10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/4262-C4-2024-SM GREEN BROTHERS TRADERS LLP.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=4)
-10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Blue Flame , Bion Renewable - 29-08-24.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=4)
-10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/MP Contractors - Ring - 29-08-2024.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=4)
-10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Success project.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=4)
-10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/AGSO - BSF - 29-08-2024.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=4)
-10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/4013-C4-2024-SM-  Reclaps.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=4)
-10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/531-C4-2023-SM Ollos.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=4)
-10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/2869-C2-2016-SM  Rate.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=5)
-10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Private Agencies - 14-03-2024.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=5)
-10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/6479-C4-2023-SM (2) -Sahya.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=5)
-10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/6479-C4-2023-SM (2) - Ash Logix.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=6)
-10:28:21	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/6479-C4-2023-SM (2) Proceedings.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=6)
-10:28:21	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/3283-G-2023-SM (16).pdf (from https://suchitwamission.org/orders-notification/proceedings?page=6)
-10:28:21	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/proceed.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=6)
-10:28:21	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/stppro.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=6)
-10:28:21	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/Service Providers - SWM - 78 Agencies.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=6)
-10:28:21	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/Empanelled Agencies for SWM  - 3 Nos..pdf (from https://suchitwamission.org/orders-notification/proceedings?page=6)
-10:28:21	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/Empanelled Agencies for SWM - 1 No..pdf (from https://suchitwamission.org/orders-notification/proceedings?page=6)
-10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/3115-C4-2013-SM Proceedings.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=6)
-
-HTTrack Website Copier/3.49-2 mirror complete in 9 minutes 41 seconds : 1029 links scanned, 831 files written (320842914 bytes overall) [307939639 bytes received at 530016 bytes/sec], 24322504 bytes transferred using HTTP compression in 259 files, ratio 29%, 24.0 requests per connection
-(197 errors, 0 warnings, 0 messages)
+HTTrack3.49-2+htsswf+htsjava launched on Wed, 01 Jul 2026 10:18:46 at https://suchitwamission.org/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://suchitwamission.org/ -O1 "C:\My Web Sites\Suchithwa Mission" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+
+
+Information, Warnings and Errors reported for this mirror:
+
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+
+	such as username/password authentication for websites mirrored in this project
+
+	do not share these files/folders if you want these information to remain private
+
+
+
+10:20:45	Error: 	"Bad Request" (400) at link https://www.googletagmanager.com/gtm.js?id= (from https://suchitwamission.org/)
+
+10:26:51	Error: 	"Not Found" (404) at link https://suchitwamission.org/orders-notification/public/img/icons/mouse-pointer.svg (from https://suchitwamission.org/orders-notification/govt_orders)
+
+10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/press-release?page=2 (from https://suchitwamission.org/press-release)
+
+10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/subscribe (from https://suchitwamission.org/press-release)
+
+10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/set_latest_news (from https://suchitwamission.org/press-release)
+
+10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/switch/language/en (from https://suchitwamission.org/orders-notification/tender_quotations)
+
+10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/orders-notification/window.location.href (from https://suchitwamission.org/orders-notification/tender_quotations)
+
+10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/empanelment/EOTlnkHoVa7OKRCB3GIV.pdf (from https://suchitwamission.org/empanelment)
+
+10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/empanelmentlist/TyqvJwXV6jS0J8gB311m.pdf (from https://suchitwamission.org/empanelment-list)
+
+10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/empanelmentlist/BtZmhORDcCPPjjT3iPcW.pdf (from https://suchitwamission.org/empanelment-list)
+
+10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/empanelmentlist/MH7aikaCuPRBk1KBEQl5.pdf (from https://suchitwamission.org/empanelment-list)
+
+10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/empanelmentlist/3OuXQs4s3d8v3k2uS25Z.pdf (from https://suchitwamission.org/empanelment-list)
+
+10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/empanelmentlist/2m4bqnszhq1zyfQW7T1Q.pdf (from https://suchitwamission.org/empanelment-list)
+
+10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/empanelmentlist/tBSSP5Z3ni7g3S0GAlWP.pdf (from https://suchitwamission.org/empanelment-list)
+
+10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/empanelmentlist/KFmkJ1Q3kQKokmhYkFPa.pdf (from https://suchitwamission.org/empanelment-list)
+
+10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/empanelmentlist/Wg80D3m6Y9ETQt863a0Q.pdf (from https://suchitwamission.org/empanelment-list)
+
+10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/empanelmentlist/vqdqaJV7YmVZxRdFNqnZ.pdf (from https://suchitwamission.org/empanelment-list)
+
+10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/empanelmentlist/g8rYGzUSNcqyZZbxU2DO.pdf (from https://suchitwamission.org/empanelment-list)
+
+10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/empanelmentlist/pk5MGn5HKf76IAdDQJed.pdf (from https://suchitwamission.org/empanelment-list)
+
+10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/empanelmentlist/I1qDe8PP7KBcQY6VCNhR.pdf (from https://suchitwamission.org/empanelment-list)
+
+10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/empanelmentlist/JYfE79CzWTNTM2s5HXMI.pdf (from https://suchitwamission.org/empanelment-list)
+
+10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/empanelmentlist/UhqwAC5g7HskoY4u0q5Y.pdf (from https://suchitwamission.org/empanelment-list)
+
+10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/empanelmentlist/2kKc0qpmpmd8oEwSbYRW.pdf (from https://suchitwamission.org/empanelment-list)
+
+10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/empanelmentlist/4ROEk55pXwL7gt5ooLMA.pdf (from https://suchitwamission.org/empanelment-list)
+
+10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/empanelmentlist/Frcc0OYv70CEDCCphpoH.pdf (from https://suchitwamission.org/empanelment-list)
+
+10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/empanelmentlist/1umvcP2KzVcEKXlz92CU.pdf (from https://suchitwamission.org/empanelment-list)
+
+10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/empanelmentlist/cd0vkshMh5xV1yHPQx0K.pdf (from https://suchitwamission.org/empanelment-list)
+
+10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/empanelmentlist/LyFk2GvsnpsktnyjxIcZ.pdf (from https://suchitwamission.org/empanelment-list)
+
+10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/empanelmentlist/AEl6VOBUjLrgxcpzq5lf.pdf (from https://suchitwamission.org/empanelment-list)
+
+10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/switch/language/mal (from https://suchitwamission.org/latest-updates)
+
+10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/headline/VjrIWyMDbaU3KRlIufe7.pdf (from https://suchitwamission.org/latest-updates)
+
+10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/headline/sGY0v2Yd7t4ufusy8S6g.pdf (from https://suchitwamission.org/latest-updates)
+
+10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/headline/1780742167_6a23f81753f38.pdf (from https://suchitwamission.org/latest-updates)
+
+10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/headline/1780742220_6a23f84c5dc75.pdf (from https://suchitwamission.org/latest-updates)
+
+10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/headline/1780590988_6a21a98cac7ca.pdf (from https://suchitwamission.org/latest-updates)
+
+10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/headline/1780590813_6a21a8dd5186f.pdf (from https://suchitwamission.org/latest-updates)
+
+10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/headline/1780389997_6a1e986db6e2a.pdf (from https://suchitwamission.org/latest-updates)
+
+10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/headline/1780292724_6a1d1c7474ae5.pdf (from https://suchitwamission.org/latest-updates)
+
+10:26:51	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/headline/dDKteMhB3rQ3Zsjqwt1v.pdf (from https://suchitwamission.org/latest-updates)
+
+10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/digital-library/lwm (from https://suchitwamission.org/lwm)
+
+10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/lwm/technical-details_19 (from https://suchitwamission.org/lwm)
+
+10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/lwm/technical-details_18 (from https://suchitwamission.org/lwm)
+
+10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/lwm/technical-details_11 (from https://suchitwamission.org/lwm)
+
+10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/lwm/mobile-septage-treatment-unit (from https://suchitwamission.org/lwm)
+
+10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/lwm/greywater-management-facility (from https://suchitwamission.org/lwm)
+
+10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/lwm/faecal-sludge-treatment-plant (from https://suchitwamission.org/lwm)
+
+10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/lwm/sewage-treatment-plant (from https://suchitwamission.org/lwm)
+
+10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/GeMLoHQYjZx3qcmF0JxY.pdf (from https://suchitwamission.org/lwm)
+
+10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/FaH7aYHBiConPcBvuMfi.pdf (from https://suchitwamission.org/lwm)
+
+10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/m34FAulP42KKA6badvtM.pdf (from https://suchitwamission.org/lwm)
+
+10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/LefdokuGPogwIQu3SXNX.pdf (from https://suchitwamission.org/lwm)
+
+10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/GRdi6QfkLGSf6dqFbgtP.pdf (from https://suchitwamission.org/lwm)
+
+10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/orders-notification/lwm/govt_orders (from https://suchitwamission.org/lwm)
+
+10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/orders-notification/lwm/tender_quotations (from https://suchitwamission.org/lwm)
+
+10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/orders-notification/lwm/notifications (from https://suchitwamission.org/lwm)
+
+10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/orders-notification/lwm/circulars (from https://suchitwamission.org/lwm)
+
+10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/orders-notification/lwm/proceedings (from https://suchitwamission.org/lwm)
+
+10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/news-and-events/anti-dumping-campaign-nss-volunteers-with-camera-eyes (from https://suchitwamission.org/lwm)
+
+10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/news-and-events/orientation-26-refresher-training-on-swachh-bharat-mission-urban-scheme-and-swachh-survekshan (from https://suchitwamission.org/lwm)
+
+10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/news-and-events/attukal-pongala-green-protocol-campaign-inauguration (from https://suchitwamission.org/lwm)
+
+10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/news-and-events/orientation-workshop-for-namaste-nodal-officers (from https://suchitwamission.org/lwm)
+
+10:26:52	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/digital-library/swm (from https://suchitwamission.org/swm)
+
+10:27:06	Error: 	"Not Found" (404) at link https://suchitwamission.org/publication/public/img/icons/mouse-pointer.svg (from https://suchitwamission.org/publication/swm-rules-2026)
+
+10:28:08	Error: 	"Not Found" (404) at link https://suchitwamission.org/news-and-events/public/img/icons/mouse-pointer.svg (from https://suchitwamission.org/news-and-events/e0b4b8e0b58de0b4b8e0b58d-e0b495)
+
+10:28:08	Error: 	"Not Found" (404) at link https://suchitwamission.org/testimonials/public/img/icons/mouse-pointer.svg (from https://suchitwamission.org/testimonials/abraham-thomas-renjith)
+
+10:28:08	Error: 	"Not Found" (404) at link https://suchitwamission.org/publication/iec/public/img/icons/mouse-pointer.svg (from https://suchitwamission.org/publication/iec/booklets)
+
+10:28:09	Error: 	"Not Found" (404) at link https://suchitwamission.org/programmes/public/img/icons/mouse-pointer.svg (from https://suchitwamission.org/programmes/suchitwa-keralam-28rural29)
+
+10:28:09	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/G.O.1455 (1).pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=3)
+
+10:28:09	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/G.O. 1456.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=3)
+
+10:28:09	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/G O(Rt) 1755-2024-LSGD.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=3)
+
+10:28:09	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/GO 1401-2023 Plan Rev.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=3)
+
+10:28:09	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/G.O.(Rt)No.2515-2024-LSGD Dated1-12-2024.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=3)
+
+10:28:09	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/GO 1835(1).pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=3)
+
+10:28:09	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/GO(rt)no 2555-2024-LSGD janakiya campaign commitee-new members.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=3)
+
+10:28:09	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Forward Linkage of Non-biodegradable Waste Empanelment List.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=3)
+
+10:28:09	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/GO(rt) no 1427-2024lsgd wayanad waste mgmt.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=3)
+
+10:28:09	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/SGLR GO.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=3)
+
+10:28:09	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/User Fee GO.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=4)
+
+10:28:09	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Empanelled Agencies for GC - 5 Agencies - 4-01-2022.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=5)
+
+10:28:09	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/HKS GO.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=5)
+
+10:28:09	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/GO  AS of R&U 22-23.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=5)
+
+10:28:09	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/G.O.NO.3180  GO  ODF Plus.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=5)
+
+10:28:09	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/gobioremd.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=5)
+
+10:28:09	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/GC - Hi-Tech - 08-11-2021.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=5)
+
+10:28:09	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/2537-C1-2021-SM - Empanellment proceedings (1).pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=5)
+
+10:28:09	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/engineer consultan.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=5)
+
+10:28:09	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/All Unit Rate - 16-09-2022.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=5)
+
+10:28:09	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Request for Proposal (RFP) - Empanelment Proceedings 27-05-2022.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=5)
+
+10:28:09	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/HSS Extension-2022.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=5)
+
+10:28:09	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Enforcement Squad GO.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=5)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/go212.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=10)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/go211.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=10)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/go210.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=10)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/go209.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=10)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/go208.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=10)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/go207.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=10)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/go206.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=10)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/go205.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=10)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/go204.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=10)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/go203.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=10)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/go202.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=10)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/go201.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=10)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/go200.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=10)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/orders-notification/govt_orders?page=13 (from https://suchitwamission.org/orders-notification/govt_orders?page=10)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/HbBkziHIc9E3j16rQ1of.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/mZ4Mn79AzTa6V5OeAiuC.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/f0jDZIclP2YZMvPBEKhn.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/T71cXH1XIRGw6Nw39kya.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/NwSTUy26NhRGmgUspEec.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/lxhKv6WORXrMCGM288HG.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/7pWnGzqyCbiJbJyBdFpm.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/XlJ2ROMZXHq6F0Cr8TcO.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/udS0MNOoZHjpmI233aL3.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/PzZ0lSFl8e8B3Xgf0SnD.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/rCyGeYDV63fZZLhnn9AO.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/ndV0UfVHi7EJNKdyQLt1.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/kZJ12bvafJuamX9BqhbP.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/T11HhZvfGwFuk82H9aQa.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/m2Ci8bbFl7Lb445kQVSi.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/JgluvWY1HHB65si7nL8V.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/FmsykW4r98LyxblbRO3o.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/ssbcIVxb3dMEZweL0jSe.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/ihNhqDfqmvsx0TOwisxR.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/orders-notification/govt_orders?page=20 (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/orders-notification/govt_orders?page=14 (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/orders-notification/govt_orders?page=15 (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/orders-notification/govt_orders?page=16 (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/orders-notification/govt_orders?page=17 (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/orders-notification/govt_orders?page=18 (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/orders-notification/govt_orders?page=19 (from https://suchitwamission.org/orders-notification/govt_orders?page=21)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/8DUGT7UoEVag3Iw8hIwg.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=22)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/rssiHJiCyzmmZwuQzTrO.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=22)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/kCqqzI5PWWio4NPw5BDG.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=22)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/S6ucTW8jVnSpkvAi1Oug.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=22)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/clJOzINUw9DBeoSVoS8H.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=22)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/ISu34QBNj4p4NnIaPIEq.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=22)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/gSRASyV2F25MFnoBkZ9j.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=22)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/ABt1FxBk8go7cnTqMQH8.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=22)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/CdwJ1Ua8AaTKv7c8x4Vz.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=22)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/qEpluiSNKpZlm70qxhXH.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=22)
+
+10:28:19	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/DSNR4IQrEuYXEim3sr29.pdf (from https://suchitwamission.org/orders-notification/govt_orders?page=22)
+
+10:28:19	Error: 	"Not Found" (404) at link https://suchitwamission.org/swm/public/img/icons/mouse-pointer.svg (from https://suchitwamission.org/swm/waste-to-energy-plants)
+
+10:28:19	Error: 	"Not Found" (404) at link https://suchitwamission.org/swm/image37.jpg (from https://suchitwamission.org/swm/centralized-biogas)
+
+10:28:19	Error: 	"Not Found" (404) at link https://suchitwamission.org/swm/image19.png (from https://suchitwamission.org/swm/centralized-biogas)
+
+10:28:19	Error: 	"Not Found" (404) at link https://suchitwamission.org/orders-notification/swm/public/img/icons/mouse-pointer.svg (from https://suchitwamission.org/orders-notification/swm/govt_orders)
+
+10:28:20	Error: 	"Not Found" (404) at link https://suchitwamission.org/video-gallery/public/img/icons/mouse-pointer.svg (from https://suchitwamission.org/video-gallery/iec)
+
+10:28:20	Error: 	"Not Found" (404) at link https://suchitwamission.org/news-media/iec/public/img/icons/mouse-pointer.svg (from https://suchitwamission.org/news-media/iec/paper-cuttings)
+
+10:28:20	Error: 	"Not Found" (404) at link https://suchitwamission.org/capacity-building/public/img/icons/mouse-pointer.svg (from https://suchitwamission.org/capacity-building/resources-and-tools)
+
+10:28:20	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/SM-390-2025-Grey water proceedings (1).pdf (from https://suchitwamission.org/orders-notification/proceedings?page=2)
+
+10:28:20	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Packaged Proceedings-1.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=2)
+
+10:28:20	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/LWM Empanelment 2025-2028-1 (1).pdf (from https://suchitwamission.org/orders-notification/proceedings?page=2)
+
+10:28:20	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/List of empaneled agencies for forward linkage of non-biodegradable waste having direct agreement with cement factories.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=2)
+
+10:28:20	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Power Green Eco Solutions - SM_843_2024-C4.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=2)
+
+10:28:20	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Patcast Industries - SM_842_2024-C4 .pdf (from https://suchitwamission.org/orders-notification/proceedings?page=2)
+
+10:28:20	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Green Earth Solutions.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=2)
+
+10:28:20	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Ecobean Enviro Solutions.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=2)
+
+10:28:20	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Proceedings AGSO (1).pdf (from https://suchitwamission.org/orders-notification/proceedings?page=2)
+
+10:28:20	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Proceedings agripoint (1).pdf (from https://suchitwamission.org/orders-notification/proceedings?page=2)
+
+10:28:20	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Omega Proceedings (2).pdf (from https://suchitwamission.org/orders-notification/proceedings?page=2)
+
+10:28:20	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/document (2) (1).pdf (from https://suchitwamission.org/orders-notification/proceedings?page=2)
+
+10:28:20	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Hygiene - Ring - 14-11-2024.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=2)
+
+10:28:20	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/GC - MHT.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=2)
+
+10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/VYBECOS Proceedings.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=2)
+
+10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Omega Proceedings (1).pdf (from https://suchitwamission.org/orders-notification/proceedings?page=2)
+
+10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Thalir Haritha Karma Sena - Ring Compost.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=2)
+
+10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Parakkal Proceedings.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=2)
+
+10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Liger - Ring Compost - 14-11-2024.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=3)
+
+10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Keeral - GC - 15-11-24.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=3)
+
+10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/E-nadu - Gee Community, Eyc- 29-11-2024.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=3)
+
+10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/4561-C4-2024-SM-Best Industries.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=3)
+
+10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/4423-C4-2024-SM - Niravu.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=3)
+
+10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/5121-C4-2024-SM - Raju%27s.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=3)
+
+10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/4547-C4-2024-SM- MRM.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=3)
+
+10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/4566-C4-2024-SM - Jetco.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=3)
+
+10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Foab - Innoculum - 24-2024.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=3)
+
+10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/COINCO - Ring Compost - 19-10-2024.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=3)
+
+10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Arangathu Aggregates - C&D Waste - 19-10-2024.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=3)
+
+10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/2781-C4-2024-SM Sunage.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=3)
+
+10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/4262-C4-2024-SM GREEN BROTHERS TRADERS LLP.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=4)
+
+10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Blue Flame , Bion Renewable - 29-08-24.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=4)
+
+10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/MP Contractors - Ring - 29-08-2024.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=4)
+
+10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Success project.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=4)
+
+10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/AGSO - BSF - 29-08-2024.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=4)
+
+10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/4013-C4-2024-SM-  Reclaps.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=4)
+
+10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/531-C4-2023-SM Ollos.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=4)
+
+10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/2869-C2-2016-SM  Rate.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=5)
+
+10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/Private Agencies - 14-03-2024.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=5)
+
+10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/6479-C4-2023-SM (2) -Sahya.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=5)
+
+10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/6479-C4-2023-SM (2) - Ash Logix.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=6)
+
+10:28:21	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/6479-C4-2023-SM (2) Proceedings.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=6)
+
+10:28:21	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/3283-G-2023-SM (16).pdf (from https://suchitwamission.org/orders-notification/proceedings?page=6)
+
+10:28:21	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/proceed.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=6)
+
+10:28:21	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/stppro.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=6)
+
+10:28:21	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/Service Providers - SWM - 78 Agencies.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=6)
+
+10:28:21	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/Empanelled Agencies for SWM  - 3 Nos..pdf (from https://suchitwamission.org/orders-notification/proceedings?page=6)
+
+10:28:21	Error: 	"Too Many Requests" (429) at link https://suchitwamission.org/pdf/tender/Empanelled Agencies for SWM - 1 No..pdf (from https://suchitwamission.org/orders-notification/proceedings?page=6)
+
+10:28:21	Error: 	"Not Found" (404) at link https://suchitwamission.org/pdf/tender/3115-C4-2013-SM Proceedings.pdf (from https://suchitwamission.org/orders-notification/proceedings?page=6)
+
+
+HTTrack Website Copier/3.49-2 mirror complete in 9 minutes 41 seconds : 1029 links scanned, 831 files written (320842914 bytes overall) [307939639 bytes received at 530016 bytes/sec], 24322504 bytes transferred using HTTP compression in 259 files, ratio 29%, 24.0 requests per connection
+
+(197 errors, 0 warnings, 0 messages)
+
